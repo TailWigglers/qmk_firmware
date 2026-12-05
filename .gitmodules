@@ -25,3 +25,7 @@
 	path = lib/lvgl
 	url = https://github.com/qmk/lvgl.git
 	branch = release/v8.2
+[submodule "modules/openrgb"]
+	path = modules/openrgb
+	url = https://gitlab.com/OpenRGBDevelopers/QMK-OpenRGB.git
+	branch = module_revD
